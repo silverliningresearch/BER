@@ -105,14 +105,14 @@
         quotaAirlineDestUrl = `${dataSourceBase}/${prj}/ASQ_Quota_Airline_Dest.js?token=${userToken}`;
         quotaAirlineUrl = `${dataSourceBase}/${prj}/ASQ_Quota_Airlines.js?token=${userToken}`;
         quotaDestUrl = `${dataSourceBase}/${prj}/ASQ_Quota_Dest.js?token=${userToken}`;
-        flightListUrl = `${dataSourceBase}/${prj}/flight_list_Departure.js?token=${userToken}`;
+        flightListUrl = `${dataSourceBase}/BER_PS/flight_list_Departure.js?token=${userToken}`;
       } else {
         // Fallback GitHub repository without token
         interviewStatsUrl = `${dataSourceBase}/${prj}/interview_statistics_asq.js`;
         quotaAirlineDestUrl = `${dataSourceBase}/${prj}/ASQ_Quota_Airline_Dest.js`;
         quotaAirlineUrl = `${dataSourceBase}/${prj}/ASQ_Quota_Airlines.js`;
         quotaDestUrl = `${dataSourceBase}/${prj}/ASQ_Quota_Dest.js`;
-        flightListUrl = `${dataSourceBase}/${prj}/flight_list_Departure.js`;
+        flightListUrl = `${dataSourceBase}/BER_PS/flight_list_Departure.js`;
       }
 
       // Load remote data scripts via fetch+eval to bypass MIME type restriction
