@@ -103,6 +103,27 @@ function initCurrentTimeVars() {
       total_quota = 1100;
       break;    
 
+    case "01-2027":              
+    case "02-2027":                  
+    case "03-2027":              
+    case "04-2027":              
+      total_quota = 1100;
+      break;    
+
+    case "05-2027":              
+    case "06-2027":              
+    case "07-2027":              
+    case "08-2027":              
+    case "09-2027":              
+    case "10-2027":                          
+      total_quota = 1300;
+      break;    
+
+    case "11-2027":              
+    case "12-2027":                          
+      total_quota = 1100;
+      break;       
+
     default:
       total_quota = 1834;
       break;
