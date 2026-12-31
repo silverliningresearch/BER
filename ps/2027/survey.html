@@ -229,11 +229,11 @@
     <script>
         window.addEventListener('load', function () {
 
-        var current_url = window.location.href;
-        if (current_url.includes("?l=")) {
-          var new_url = current_url.substring(0, current_url.length - 5)
-          location.assign(new_url);
-        }
+        // var current_url = window.location.href;
+        // if (current_url.includes("?l=")) {
+        //   var new_url = current_url.substring(0, current_url.length - 5)
+        //   location.assign(new_url);
+        // }
 
 
       });
@@ -252,11 +252,12 @@
               }
             }
 
-            if ( api.fn.getCurrentPageIndex()==0) {
-              const queryString = window.location.search;
-              const urlParams = new URLSearchParams(queryString);
-              const tmptoken = urlParams.get('token');
-              api.fn.answers({user_token: tmptoken});
+            if ( api.fn.getCurrentPageIndex() < 5) {
+              // const queryString = window.location.search;
+              // const urlParams = new URLSearchParams(queryString);
+              // const tmptoken = urlParams.get('token');
+              // api.fn.answers({user_token: tmptoken});
+              api.fn.answers({user_token: userToken});              
             }
 
             if (api.fn.getCurrentPageIndex() === 2) { //Flight departure // Tam note: not change for BER PS 2027
